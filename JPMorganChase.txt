@@ -1,5 +1,5 @@
 SWE3 - Java Spring Boot
----------L1- Round----------
+---------L1- Round---------- [60 minutes]
 1. Resume and project discussion
 ---- Java ----
 2. Volatile, synchronised, and Atomic keywords.
@@ -16,17 +16,33 @@ Kubernetes
 
 AI Assistent
 1. Which tools have you used, and how have you used them?
-2. How to overcome hallucinations by the agents.
+2. How do you overcome hallucinations by the agents?
 3. How would you approach it if you have a story with 8 points to implement in 2 days with assistant help?
 4. What guardrails and security rules would you put in place for an AI assistant used in the financial domain, and why?
 
 Microservices/APIs
 1. How to resolve a production api getting an out-of-memory error?
-2. How to resolve a production api getting an out-of-memory error if the heap looks fine ? What could be the reasons?
+2. How to resolve a production api getting an out-of-memory error if the heap looks fine? What could be the reasons?
 3. Given code where two threads are trying to debit the amount in the payments API, give an implementation to make sure only one thread can perform
 debit as the amount is available enough for one debit? Explain what constraints can be added in the DB?
-4. Explain when multiple pods are running the same code,  maintaining consistency.
+4. Explain when multiple pods are running the same code, maintaining consistency across them.
 
 Code :-
 Rate Limiter using the Token Bucket algorithm to work in a multithreaded environment. 
 
+
+--------------- L2 Round-------------------  [60 minutes]
+1. Current Project
+2. Authentication and authorisation in the current project
+3. Understanding TLS authentication, API Gateway role in authentication
+4. JWT token validation in the API Gateway and later at the API level.
+5. Refresh tokens and JWTs are so popular
+6. Use any AI tool to create a high-level design of a web API that interacts with backend/db contaning PII data; implement what kind of security layer you will add to make sure it is never hacked.
+7. Explain design patterns used; picked the Saga pattern.
+8. RabbitMQ: explain the dead letter queue.
+9. Difference between SQL and NoSQL DB; explain use cases.
+10. Puzzle: 
+There are 4 people (A, B, C, and D) who want to cross a bridge at night.
+A, B, C, and D take 1, 2, 5, and 8 minutes, respectively, to cross the bridge.
+There is only one torch with them, and the bridge cannot be crossed without the torch.
+There cannot be more than two people on the bridge at any time, and when two people cross the bridge together, they must move at the slower person's pace.
