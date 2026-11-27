@@ -1,0 +1,3 @@
+HackerRank OA [60 minutes]
+1. Spring Boot question: develop e-commerce category analytics.
+2. DSA: https://codeforces.com/problemset/problem/229/A
