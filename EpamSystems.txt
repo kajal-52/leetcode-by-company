@@ -27,6 +27,8 @@ Output array - [0, 4, 4, 6, 8]
 
 Output - "#HelloWorldJava"
 
+
 Technical Interview
 1. Solve using java streams given an integer array, return a list of integers in sorted by frequency if frequency is same, sorted by Value.
-
+2. Difference between groupingby and partitioningBy.
+ 
