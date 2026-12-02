@@ -15,3 +15,18 @@ Output - 6
 # Technical Interview
 1. https://leetcode.com/problems/longest-substring-without-repeating-characters/description/
 2. Given an ArrayList, find the 4th Longest string length using Java streams.
+
+
+Coding Assessment: 
+
+1. Given an array, find the range i.e. max value encountered - min value encountered. for first index range is 0.
+Input Array - [6, 2, 5, 8, 10]
+Output array - [0, 4, 4, 6, 8]
+
+2. Given a string  s= "Hello world java", containing trailing spaces and endLines, return hashtag string with each strings first character as Capital. Solve using Java Streams only.
+
+Output - "#HelloWorldJava"
+
+Technical Interview
+1. Solve using java streams given an integer array, return a list of integers in sorted by frequency if frequency is same, sorted by Value.
+
